@@ -1,28 +1,28 @@
 {
   "summary": {
-    "total_clones": 6833,
-    "unique_clones": 3868,
-    "total_clones_raw": 7391,
+    "total_clones": 6857,
+    "unique_clones": 3880,
+    "total_clones_raw": 7415,
     "last_7_days": {
-      "total_clones": 111,
+      "total_clones": 112,
       "unique_clones": 65,
-      "average_daily_clones": 15.86,
+      "average_daily_clones": 16.0,
       "average_daily_unique_clones": 9.29,
       "days_included": 7,
       "days_discarded": 0
     },
     "last_30_days": {
-      "total_clones": 456,
-      "unique_clones": 256,
-      "average_daily_clones": 15.2,
-      "average_daily_unique_clones": 8.53,
+      "total_clones": 469,
+      "unique_clones": 265,
+      "average_daily_clones": 15.63,
+      "average_daily_unique_clones": 8.83,
       "days_included": 30,
       "days_discarded": 0
     },
     "last_refresh": {
-      "timestamp": "2026-12-22T02:24:08.132064Z",
-      "total_clones": 6833,
-      "unique_clones": 3868
+      "timestamp": "2026-12-23T02:23:31.094137Z",
+      "total_clones": 6857,
+      "unique_clones": 3880
     }
   },
   "annotations": [
@@ -2849,6 +2849,11 @@
       "timestamp": "2026-12-20T00:00:00Z",
       "count": 10,
       "uniques": 6
+    },
+    {
+      "timestamp": "2026-12-21T00:00:00Z",
+      "count": 24,
+      "uniques": 12
     }
   ]
 }
